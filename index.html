@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Detailing | Mobile Auto Detailing, St. Paul MN</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Nunito:wght@400;600;700&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--gold:#b8962e;--gold-lt:#d4af5a;--black:#0a0a0a;--offwhite:#faf8f4;--cream:#f0ead8;--text:#1a1a1a;--muted:#666}
+body{font-family:'Nunito',sans-serif;color:var(--text);background:#fff;line-height:1.65}
+nav{background:var(--black);display:flex;align-items:center;justify-content:space-between;padding:0 1.5rem;min-height:64px;position:sticky;top:0;z-index:100;flex-wrap:wrap;gap:.5rem}
+.nav-brand{font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:#fff;text-decoration:none;letter-spacing:.04em}
+.nav-brand span{color:var(--gold-lt)}
+.nav-phone{color:var(--gold-lt);font-weight:700;font-size:1.05rem;text-decoration:none}
+.nav-phone:hover{color:#fff}
+.hero{background:var(--black);color:#fff;text-align:center;padding:5rem 1.5rem 4.5rem}
+.hero-crown{font-size:2.5rem;margin-bottom:1rem}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.5rem,6vw,4rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--gold-lt)}
+.hero p{font-size:1.1rem;max-width:500px;margin:0 auto 2rem;opacity:.85}
+.gold-btn{display:inline-block;background:var(--gold);color:#fff;font-weight:700;font-size:1.05rem;padding:.95rem 2.5rem;border-radius:4px;text-decoration:none;letter-spacing:.02em;transition:background .2s}
+.gold-btn:hover{background:var(--gold-lt)}
+.hero-note{margin-top:1.5rem;font-size:.87rem;color:#aaa}
+.divider{background:var(--gold);height:3px;width:60px;margin:0 auto}
+.promise{background:var(--cream);padding:3rem 1.5rem;text-align:center}
+.promise p{max-width:600px;margin:0 auto;font-size:1.05rem;color:#3a3020;line-height:1.8}
+.promise p strong{color:var(--gold)}
+.services{padding:5rem 1.5rem;max-width:1080px;margin:0 auto}
+.section-rule{display:flex;align-items:center;gap:1rem;margin-bottom:1rem}
+.section-rule::before,.section-rule::after{content:'';flex:1;height:1px;background:var(--gold);opacity:.3}
+.section-tag{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);white-space:nowrap}
+.section-h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,5vw,2.8rem);text-align:center;margin-bottom:.5rem}
+.section-sub{text-align:center;color:var(--muted);max-width:500px;margin:0 auto 3rem}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem}
+.svc{background:var(--offwhite);border-radius:8px;padding:2rem 1.5rem;border-bottom:3px solid var(--gold);transition:box-shadow .2s}
+.svc:hover{box-shadow:0 6px 24px rgba(184,150,46,.12)}
+.svc .icon{font-size:2rem;margin-bottom:.75rem}
+.svc h3{font-family:'Cormorant Garamond',serif;font-size:1.25rem;margin-bottom:.4rem;color:var(--black)}
+.svc p{font-size:.9rem;color:var(--muted)}
+.cta-section{background:linear-gradient(135deg,var(--black) 0%,#1a150a 100%);color:#fff;text-align:center;padding:5rem 1.5rem}
+.cta-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,5vw,3rem);margin-bottom:.75rem}
+.cta-section p{max-width:480px;margin:0 auto 2rem;opacity:.85}
+.btn-gold-outline{display:inline-block;border:2px solid var(--gold-lt);color:var(--gold-lt);font-weight:700;padding:.9rem 2.2rem;border-radius:4px;text-decoration:none;transition:background .2s,color .2s}
+.btn-gold-outline:hover{background:var(--gold);color:#fff;border-color:var(--gold)}
+.contact{padding:4.5rem 1.5rem;max-width:640px;margin:0 auto;text-align:center}
+.contact h2{font-family:'Cormorant Garamond',serif;font-size:2.2rem;margin-bottom:.4rem}
+.contact-cards{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:2rem}
+@media(max-width:460px){.contact-cards{grid-template-columns:1fr}}
+.cc{background:var(--offwhite);border-radius:8px;padding:1.5rem;text-align:center}
+.cc .c-icon{font-size:1.5rem;margin-bottom:.4rem}
+.cc label{display:block;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);margin-bottom:.2rem}
+.cc a,.cc span{font-size:.97rem;font-weight:700;color:var(--text);text-decoration:none}
+.cc a:hover{color:var(--gold)}
+footer{background:var(--black);color:#444;text-align:center;padding:1.5rem;font-size:.87rem}
+footer strong{color:#888}
+.sticky-bar{display:none;position:fixed;bottom:0;left:0;right:0;background:var(--gold);padding:.9rem;text-align:center;z-index:200}
+.sticky-bar a{color:#fff;font-weight:700;font-size:1.1rem;text-decoration:none}
+@media(max-width:640px){.sticky-bar{display:block}body{padding-bottom:58px}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="nav-brand" href="#"><span>♛</span> Royal Detailing</a>
+  <a class="nav-phone" href="tel:+16516154364">(651) 615-4364</a>
+</nav>
+<section class="hero">
+  <div class="hero-crown">♛</div>
+  <h1>Your Car Deserves<br><em>Royal Treatment</em></h1>
+  <p>Professional mobile auto detailing in St. Paul, MN. We come to you — no appointments needed at a shop.</p>
+  <a class="gold-btn" href="tel:+16516154364">Call Now: (651) 615-4364</a>
+  <p class="hero-note">St. Paul, MN &bull; Mobile — We Come to You &bull; 5-Star Rated</p>
+</section>
+<div class="promise">
+  <p>At Royal Detailing, we believe every car deserves to look its best. <strong>We bring the equipment to your door</strong> — all you have to do is call.</p>
+</div>
+<section class="services">
+  <div class="section-rule"><span class="section-tag">Services</span></div>
+  <h2 class="section-h2">What We Offer</h2>
+  <p class="section-sub">Mobile detailing packages designed to restore and protect your vehicle — inside and out.</p>
+  <div class="svc-grid">
+    <div class="svc"><div class="icon">✨</div><h3>Exterior Detail</h3><p>Hand wash, dry, clay bar treatment, polish, and protective wax to restore your paint's original shine.</p></div>
+    <div class="svc"><div class="icon">🪑</div><h3>Interior Detail</h3><p>Thorough vacuum, wipe-down of all surfaces, window cleaning, and odor treatment for a fresh interior.</p></div>
+    <div class="svc"><div class="icon">🚘</div><h3>Full Detail Package</h3><p>Complete interior and exterior service — the works. Your car will look brand new when we're done.</p></div>
+    <div class="svc"><div class="icon">🏠</div><h3>We Come to You</h3><p>Home, work, wherever. We bring the water, supplies, and expertise — you just unlock the car.</p></div>
+  </div>
+</section>
+<section class="cta-section">
+  <h2>Book Your Detail Today</h2>
+  <p>Give us a call and we'll set up a time that's convenient for you. Quick response, fair prices, royal results.</p>
+  <a class="btn-gold-outline" href="tel:+16516154364">Call (651) 615-4364</a>
+</section>
+<section class="contact">
+  <h2>Contact Royal Detailing</h2>
+  <p style="color:var(--muted)">Call to schedule — we'll come to you anywhere in St. Paul.</p>
+  <div class="contact-cards">
+    <div class="cc"><div class="c-icon">📞</div><label>Phone</label><a href="tel:+16516154364">(651) 615-4364</a></div>
+    <div class="cc"><div class="c-icon">📍</div><label>Location</label><span>461 Wilder St<br>St. Paul, MN 55104</span></div>
+  </div>
+</section>
+<footer><strong>Royal Detailing</strong> &bull; St. Paul, MN &bull; (651) 615-4364 &bull; &copy; 2026</footer>
+<div class="sticky-bar"><a href="tel:+16516154364">&#128222; Call: (651) 615-4364</a></div>
+</body>
+</html>
